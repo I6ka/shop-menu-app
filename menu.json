@@ -1,0 +1,50 @@
+{
+  "shop": {
+    "name": "炉端酒場 ともしび",
+    "hours": "17:00 - 22:00",
+    "holiday": "毎週月曜日",
+    "address": "〒000-0000 〇〇県ともしび町1-2-3"
+  },
+  "notices": [
+    "12月25日はお休みになります。",
+    "12月30日は20:00まで営業します。",
+    "新年は1月5日から営業開始します。"
+  ],
+  "menu": [
+    {
+      "id": 1,
+      "name": "焼き鳥盛り合わせ",
+      "price": 1200,
+      "category": "焼き物",
+      "recommended": false
+    },
+    {
+      "id": 2,
+      "name": "刺身盛り合わせ",
+      "price": 1800,
+      "category": "刺身",
+      "recommended": true
+    },
+    {
+      "id": 3,
+      "name": "天ぷら盛り合わせ",
+      "price": 1500,
+      "category": "揚げ物",
+      "recommended": false
+    },
+    {
+      "id": 4,
+      "name": "おでん盛り合わせ",
+      "price": 1000,
+      "category": "煮物",
+      "recommended": false
+    },
+    {
+      "id": 5,
+      "name": "枝豆",
+      "price": 400,
+      "category": "おつまみ",
+      "recommended": false
+    }
+  ]
+}
